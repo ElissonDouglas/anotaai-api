@@ -1,4 +1,4 @@
-package com.anotaai.api.event;
+package com.anotaai.api.domain.event;
 
 
 import jakarta.persistence.Entity;
